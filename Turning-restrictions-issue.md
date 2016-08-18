@@ -1,4 +1,3 @@
-# Turning restrictions issue
 
 The BRouter does honour access restrictions of OSM ways, if they are attributes of the ways themselves. I.e. it will not lead you toward a road your vehicle is not allowed to go along.
 
