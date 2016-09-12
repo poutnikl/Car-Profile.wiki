@@ -1,13 +1,15 @@
-#### Experimental Car profile template. Beware of lack of turning restrictions, given by current BRouter design.
+**Experimental Car profile template**
 
-* This is a development version of Car profile template, that may be a head of the released [Car profiles](https://github.com/poutnikl/Brouter-profiles/raw/master/BR-Car-Profiles.zip). 
-* See more at [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) and [Brouter profiles Wiki](https://github.com/poutnikl/Brouter-profiles/wiki)
+* Beware of lack of [turning restrictions](https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue), given by current BRouter design.
+
 * You can derive respective development versions of the profiles from this latest [Template file](https://raw.githubusercontent.com/poutnikl/Car-Profile/master/Car-test-Template.brf) by 2 ways. 
 
     * 1/ Use modification table below ( for now not covering all profiles ). While saving, do not forget the .brf extension.
     * 2/ Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat). 
         * Check its prerequisities inside the batch code ( presence and provided location of sed.exe, wget.exe and (optionally) 7z.exe utilities.
         * Run the batch with "car" parameter as "sedbatch car" from the Windows command line.
+
+* See also [Brouter-profiles](https://github.com/poutnikl/Brouter-profiles) and [Brouter profiles Wiki](https://github.com/poutnikl/Brouter-profiles/wiki)
 
 * List below is under construction, not reflecting fully the profile packages
 
