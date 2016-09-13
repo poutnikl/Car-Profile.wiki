@@ -5,10 +5,7 @@
 * The most important profiles are published at [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles) in ZIP/7z archives.
 * The full list of generated Car profiles is published in zip/7z archives at [Car profile template repository](https://github.com/poutnikl/Car-Profile).
 
-* If the template file is newer than published profiles, you may want to get profiles based on the latest [Template file](https://raw.githubusercontent.com/poutnikl/Car-Profile/master/Car-test-Template.brf).  
-    * Use this [Windows batchfile sedbatch.bat](https://raw.githubusercontent.com/poutnikl/Brouter-profiles/master/sedbatch.bat). 
-    * Check its prerequisities inside the batch code ( presence and provided location of sed.exe, wget.exe and (optionally) 7z.exe utilities.
-    * Run the batch with "car" parameter as "sedbatch car" from the Windows command line.
+* Otherwise follow the general [Guide for getting profiles](https://github.com/poutnikl/Brouter-profiles/wiki/Getting-profiles).
 
 * If you are not satisfied with pre-generated ready to use profiles, you may want to design your own fine tuned version, using the modification table below.
 
