@@ -1,6 +1,6 @@
 **Experimental Car profile template**
 
-* ~~Beware of lack of [turning restrictions](https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue), given by current BRouter design.~~  Turn restriction implemented in BRouter 1.4.8 ( with RD5 data 14-NOV-2016 or newer ). No change needed for car profiles. Bicycle profile need it turn on explicitly.
+* ~~Beware of lack of [turning restrictions](https://github.com/poutnikl/Car-Profile/wiki/Turning-restrictions-issue), given by current BRouter design.~~  Turn restriction implemented in BRouter 1.4.8 ( with RD5 data 14-NOV-2016 or newer ). No change needed for car profiles. Bicycle profile need it turn on explicitly. Be aware of still marked as incomplete.
 
 * The most important profiles are published at [Brouter profiles repository](https://github.com/poutnikl/Brouter-profiles) in ZIP/7z archives.
 * The full list of generated Car profiles is published in zip/7z archives at [Car profile template repository](https://github.com/poutnikl/Car-Profile).
